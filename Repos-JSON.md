@@ -6,5 +6,5 @@
     created_at: String,
     updated_at: String,
     owner: String,
-    tags: String,
+    private: Boolean,
     language: String
