@@ -1,0 +1,10 @@
+    id:String,
+    name: String,
+    ssh: String,
+    http: String,
+    html: String,
+    created_at: String,
+    updated_at: String,
+    owner: String,
+    tags: String,
+    language: String
